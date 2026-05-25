@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "2e5710c9caaef88f",
+        "id": "15a32896e4d73c29",
         "type": "tabs",
         "children": [
           {
-            "id": "f0bfc25566bb9f99",
+            "id": "fb77b97881533590",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "日记/一.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "一"
+              "title": "新标签页"
             }
           }
         ]
@@ -183,25 +179,31 @@
       "bases:新建数据库": false
     }
   },
-  "active": "f0bfc25566bb9f99",
+  "active": "fb77b97881533590",
   "lastOpenFiles": [
-    "日记/2026-05-09.md",
-    "日记/一.md",
-    "日记/2026-05-07.md",
-    "日记/2026-05-08.md",
-    "未命名.canvas",
     "待办.md",
     "人生信条.md",
-    "Obsidian/Obsidian 关系图谱.md",
-    "哈佛公开课积极心理学/积极心理学.md",
-    "哈佛公开课积极心理学/积极心理学笔记.canvas",
-    "日记/心情.md",
-    "Obsidian/上头Obsidian：手把手教你用AI做好知识管理.pdf",
-    "Markdown使用教程.md",
-    "Obsidian/上头Obsidian：手把手教你用AI做好知识管理.md",
-    "日记/2026-04-26.md",
-    "日记/2026-04-25.md",
+    "日记/2026-05-25.md",
     "日记/2026-04-24.md",
+    "日记/2026-05-18.md",
+    "绿植/发财树.md",
+    "绿植/招财树.md",
+    "绿植/石香.md",
+    "日记/2026-04-25.md",
+    "日记/2026-04-26.md",
+    "日记/2026-05-07.md",
+    "日记/2026-05-08.md",
+    "日记/2026-05-09.md",
+    "日记/一.md",
+    "日记/心情.md",
+    "Markdown使用教程.md",
+    "哈佛公开课积极心理学/积极心理学.md",
+    "哈佛公开课积极心理学/约会指南（未删减版）.pdf",
+    "Obsidian/上头Obsidian：手把手教你用AI做好知识管理.pdf",
+    "哈佛公开课积极心理学/积极心理学笔记.canvas",
+    "未命名.canvas",
+    "Obsidian/Obsidian 关系图谱.md",
+    "Obsidian/上头Obsidian：手把手教你用AI做好知识管理.md",
     "日记/2026-04-23.md",
     "日记/2026-04-22.md",
     "日记/2026-04-20.md",
@@ -209,11 +211,6 @@
     "扣子.md",
     "健身.md",
     "日记.md",
-    "日记/2026-04-17.md",
-    "日记/2026-04-16.md",
-    "日记/2026-04-21.md",
-    "日记/2026-04-19.md",
-    "日记/2026-04-18.md",
     "未命名 2.canvas",
     "未命名.base",
     "未命名 1.canvas",
