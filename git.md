@@ -6,4 +6,4 @@
 ```bash git reflog ```
 
 合并
-git merge ddcedfa
+git merge *ddcedfa*
