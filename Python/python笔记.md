@@ -61,9 +61,9 @@ python -m PyInstaller main.spec
 
 2. 搭建虚拟环境：
 
-# 删除现有虚拟环境 Remove-Item .venv -Recurse -Force
+#### 删除现有虚拟环境 Remove-Item .venv -Recurse -Force
 
-# 创建新虚拟环境 python -m venv .venv # 激活虚拟环境 .\.venv\Scripts\activate.bat # 安装依赖 python -m pip install --upgrade pip pip install et-xmlfile==2.0.0 numpy==2.3.3 openpyxl==3.1.5 pandas==2.3.3 python-dateutil==2.9.0.post0 pytz==2025.2 six==1.17.0 tzdata==2025.2 pyinstaller==6.8.0 # 编译程序 python -m PyInstaller main.spec # 测试程序 .\dist\资费转换.exe
+####创建新虚拟环境 python -m venv .venv # 激活虚拟环境 .\.venv\Scripts\activate.bat # 安装依赖 python -m pip install --upgrade pip pip install et-xmlfile==2.0.0 numpy==2.3.3 openpyxl==3.1.5 pandas==2.3.3 python-dateutil==2.9.0.post0 pytz==2025.2 six==1.17.0 tzdata==2025.2 pyinstaller==6.8.0 # 编译程序 python -m PyInstaller main.spec # 测试程序 .\dist\资费转换.exe
 
 3. 在已装好包的虚拟环境里，执行：`pip freeze > requirements.txt`会生成一个清单文件，记录所有包的版本（比如 `pandas==2.3.3`、`openpyxl==3.1.5`）。
 4. 下次新建虚拟环境后，只要执行：`pip install -r requirements.txt`就能自动装完所有需要的包，不用一个个输命令。
